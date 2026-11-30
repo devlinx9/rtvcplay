@@ -1,0 +1,9 @@
+dist/
+Debug/
+Release/
+.buildResult/
+.tizen-rds/
+.metadata/
+*.wgt
+*.xlsx
+node_modules/
