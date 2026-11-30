@@ -21,6 +21,8 @@ Aplicación de TV para el catálogo gratuito de [rtvcplay.co](https://rtvcplay.c
 | [`tizen-app/`](tizen-app/README.md) | Televisores Tizen con modo desarrollador (p. ej. **UN43RU7100**, 2019) | App instalada (`.wgt`) con Tizen Studio; el video usa el reproductor AVPlay de Samsung |
 | [`web-browser/`](web-browser/README.md) | Televisores que no pueden instalar apps (p. ej. **UN48J5200**, firmware Orsay de 2014) | El navegador web del TV abre una página servida por `node serve.js` en un PC, que además hace de proxy del contenido de RTVC |
 
+**¿Cómo lo instalo en mi TV?** Guía paso a paso con Visual Studio Code: [`tizen-app/INSTALAR-VSCODE.md`](tizen-app/INSTALAR-VSCODE.md).
+
 Kit para publicar en la tienda de Samsung (textos de la ficha, notas de QA, política de privacidad, ícono y capturas): [`store/`](store/LISTING.md).
 
 Las dos carpetas son copias independientes: un cambio en una no afecta a la otra.

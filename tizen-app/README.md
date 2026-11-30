@@ -21,6 +21,9 @@ index.html  css/  js/    la app (api, nav, player, views, main)
 build.sh                 empaqueta (e instala) el .wgt desde la línea de comandos
 ```
 
+## Instalar con Visual Studio Code (recomendado)
+Guía paso a paso con la extensión **Tizen TV** de Samsung: [INSTALAR-VSCODE.md](INSTALAR-VSCODE.md).
+
 ## Instalar con Tizen Studio
 1. En el TV: **APPS** → escribe `12345` → activa **Developer mode** con la IP de tu PC → reinicia el TV.
 2. En Tizen Studio, importa **esta carpeta** (`tizen-app/`) como proyecto: *File → Import → Tizen → Tizen Project*.
